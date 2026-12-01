@@ -1,3 +1,6 @@
+# Input files
+src/main/resources/*.txt
+
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
